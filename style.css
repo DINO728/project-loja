@@ -1,0 +1,261 @@
+* {
+
+  padding: 0%;
+  margin: 0%;
+}
+
+
+body {
+  background-color: #1a1a1a;
+}
+
+.banner {
+  height: 450px;
+  width: 850px;
+  background-image: url("./assents/banner.png");
+  /*ele adiciona uma imagem como fundo*/
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+}
+
+li a {
+
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 20px;
+  padding: 25px;
+}
+
+ul {
+  display: flex;
+  /*ativa a propriedade de alinhamento*/
+  flex-direction: row;
+  /*coloca os elementos na horizontal*/
+}
+
+li {
+  list-style: none;
+  /*remove os pontos das lista*/
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#logo {
+  height: 100px;
+  width: 100px;
+}
+
+.bi {
+  font-size: 40px;
+  color: #4c544c;
+
+}
+
+.texto-banner {
+  color: #ffffff;
+  font-size: 25px;
+
+}
+
+.btn {
+  height: 45px;
+  width: 115px;
+  border-radius: 55px;
+  /*Deixa a  borda redonda*/
+  border: none;
+  /*Serve para remover a borda*/
+  color: #ffffff;
+  font-size: 19px;
+  background-color: #333333;
+  margin: 30px;
+}
+
+.banner-estrutura {
+  width: 220px;
+  padding: 30px;
+
+}
+
+.section-banner {
+  display: flex;
+  justify-content: center;
+
+}
+
+.titulo {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 35px;
+
+}
+
+.estrutura-titulo {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.produtos {
+  height: 380x;
+  width: 200px;
+}
+
+.valor {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 30px;
+}
+
+.card-texto {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+.card {
+  width: 200px;
+  height: 430px;
+}
+
+.cores {
+  height: 15px;
+  width: 15px;
+  border-radius: 100%;
+  padding: 5px;
+
+}
+
+
+.vermelho {
+  background-color: red
+}
+
+.azul {
+  background-color: blue;
+
+}
+
+.amarelo {
+  background-color: yellow;
+}
+
+.branco {
+  background-color: #ffffff;
+}
+
+.caixa-cores {
+  display: flex;
+  flex-direction: row;
+  padding: 5px;
+
+
+}
+
+.carousel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.banner-xbox {
+  background-image: url("./assents/x-box.png");
+  height: 450px;
+  width: 850px;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+
+}
+
+.texto-xbox{
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 700;
+
+
+}
+
+.banner-xbox{
+  display: flex;
+  justify-content: end;
+  
+  
+}
+
+.xbox-caixa{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 120px;
+  margin: 20px;
+}
+
+.footer {
+  width: 100%;
+  background: #111;
+  color: #ccc;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  border-radius: 18px;
+}
+
+.footer-content {
+  width: 90%;
+  max-width: 1200px;
+}
+
+.footer-columns {
+  display: flex;
+  gap: 80px;
+  margin-bottom: 30px;
+}
+
+.footer-col h3 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.footer-col a {
+  display: block;
+  color: #ccc;
+  text-decoration: none;
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+.footer-col a:hover {
+  color: white;
+}
+
+
+.rodape{
+background-color: #333333;
+margin: 7px;
+
+}
+
+.texto-final{
+color: #ffff;
+font-size: 20px;
+font-weight: 700;
+text-align: center;
+}
+.rede-social{
+  display: flex;
+  align-items: center;
+ width: 100px;
+ justify-content: space-between;
+}
